@@ -1,0 +1,449 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AB9101CE2EA486FC00E60E86 /* RealityKitContent in Frameworks */ = {isa = PBXBuildFile; productRef = AB9101CD2EA486FC00E60E86 /* RealityKitContent */; };
+		AB9102032EA4D6DF00E60E86 /* Background.rkassets in Resources */ = {isa = PBXBuildFile; fileRef = AB9102022EA4D6DF00E60E86 /* Background.rkassets */; };
+		AB9102682EA526A700E60E86 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = AB9102672EA526A700E60E86 /* FirebaseDatabase */; };
+		AB91026A2EA526A700E60E86 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = AB9102692EA526A700E60E86 /* FirebaseFirestore */; };
+		AB91026C2EA526A700E60E86 /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = AB91026B2EA526A700E60E86 /* FirebaseFirestoreCombine-Community */; };
+		AB91026E2EA526A700E60E86 /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = AB91026D2EA526A700E60E86 /* FirebaseFunctions */; };
+		AB9102702EA526A700E60E86 /* FirebaseFunctionsCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = AB91026F2EA526A700E60E86 /* FirebaseFunctionsCombine-Community */; };
+		AB9102722EA526A700E60E86 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = AB9102712EA526A700E60E86 /* FirebaseStorage */; };
+		AB9102742EA526A700E60E86 /* FirebaseStorageCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = AB9102732EA526A700E60E86 /* FirebaseStorageCombine-Community */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AB9101C82EA486FC00E60E86 /* DoodlePopVIsionOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DoodlePopVIsionOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB9101CC2EA486FC00E60E86 /* RealityKitContent */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RealityKitContent; sourceTree = "<group>"; };
+		AB9102022EA4D6DF00E60E86 /* Background.rkassets */ = {isa = PBXFileReference; lastKnownFileType = folder.rkassets; path = Background.rkassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		AB9101E02EA486FE00E60E86 /* Exceptions for "DoodlePopVIsionOS" folder in "DoodlePopVIsionOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = AB9101C72EA486FC00E60E86 /* DoodlePopVIsionOS */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AB9101CA2EA486FC00E60E86 /* DoodlePopVIsionOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AB9101E02EA486FE00E60E86 /* Exceptions for "DoodlePopVIsionOS" folder in "DoodlePopVIsionOS" target */,
+			);
+			path = DoodlePopVIsionOS;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AB9101C52EA486FC00E60E86 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB9102682EA526A700E60E86 /* FirebaseDatabase in Frameworks */,
+				AB91026C2EA526A700E60E86 /* FirebaseFirestoreCombine-Community in Frameworks */,
+				AB9102742EA526A700E60E86 /* FirebaseStorageCombine-Community in Frameworks */,
+				AB91026E2EA526A700E60E86 /* FirebaseFunctions in Frameworks */,
+				AB9101CE2EA486FC00E60E86 /* RealityKitContent in Frameworks */,
+				AB9102722EA526A700E60E86 /* FirebaseStorage in Frameworks */,
+				AB91026A2EA526A700E60E86 /* FirebaseFirestore in Frameworks */,
+				AB9102702EA526A700E60E86 /* FirebaseFunctionsCombine-Community in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AB9101BF2EA486FC00E60E86 = {
+			isa = PBXGroup;
+			children = (
+				AB9101CA2EA486FC00E60E86 /* DoodlePopVIsionOS */,
+				AB9101CB2EA486FC00E60E86 /* Packages */,
+				AB91027D2EA52A2C00E60E86 /* Frameworks */,
+				AB9101C92EA486FC00E60E86 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AB9101C92EA486FC00E60E86 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AB9101C82EA486FC00E60E86 /* DoodlePopVIsionOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AB9101CB2EA486FC00E60E86 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				AB9101CC2EA486FC00E60E86 /* RealityKitContent */,
+				AB9102022EA4D6DF00E60E86 /* Background.rkassets */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		AB91027D2EA52A2C00E60E86 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AB9101C72EA486FC00E60E86 /* DoodlePopVIsionOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AB9101E12EA486FE00E60E86 /* Build configuration list for PBXNativeTarget "DoodlePopVIsionOS" */;
+			buildPhases = (
+				AB9101C42EA486FC00E60E86 /* Sources */,
+				AB9101C52EA486FC00E60E86 /* Frameworks */,
+				AB9101C62EA486FC00E60E86 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AB9101CA2EA486FC00E60E86 /* DoodlePopVIsionOS */,
+			);
+			name = DoodlePopVIsionOS;
+			packageProductDependencies = (
+				AB9101CD2EA486FC00E60E86 /* RealityKitContent */,
+				AB9102672EA526A700E60E86 /* FirebaseDatabase */,
+				AB9102692EA526A700E60E86 /* FirebaseFirestore */,
+				AB91026B2EA526A700E60E86 /* FirebaseFirestoreCombine-Community */,
+				AB91026D2EA526A700E60E86 /* FirebaseFunctions */,
+				AB91026F2EA526A700E60E86 /* FirebaseFunctionsCombine-Community */,
+				AB9102712EA526A700E60E86 /* FirebaseStorage */,
+				AB9102732EA526A700E60E86 /* FirebaseStorageCombine-Community */,
+			);
+			productName = DoodlePopVIsionOS;
+			productReference = AB9101C82EA486FC00E60E86 /* DoodlePopVIsionOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AB9101C02EA486FC00E60E86 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					AB9101C72EA486FC00E60E86 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = AB9101C32EA486FC00E60E86 /* Build configuration list for PBXProject "DoodlePopVIsionOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AB9101BF2EA486FC00E60E86;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AB9102662EA526A700E60E86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AB9101C92EA486FC00E60E86 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AB9101C72EA486FC00E60E86 /* DoodlePopVIsionOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AB9101C62EA486FC00E60E86 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB9102032EA4D6DF00E60E86 /* Background.rkassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AB9101C42EA486FC00E60E86 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AB9101E22EA486FE00E60E86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JH5HRRGFQZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kellieho.DoodlePopVIsionOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+			};
+			name = Debug;
+		};
+		AB9101E32EA486FE00E60E86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JH5HRRGFQZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kellieho.DoodlePopVIsionOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+			};
+			name = Release;
+		};
+		AB9101E42EA486FE00E60E86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = JH5HRRGFQZ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = xros;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		AB9101E52EA486FE00E60E86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = JH5HRRGFQZ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = xros;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AB9101C32EA486FC00E60E86 /* Build configuration list for PBXProject "DoodlePopVIsionOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB9101E42EA486FE00E60E86 /* Debug */,
+				AB9101E52EA486FE00E60E86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AB9101E12EA486FE00E60E86 /* Build configuration list for PBXNativeTarget "DoodlePopVIsionOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB9101E22EA486FE00E60E86 /* Debug */,
+				AB9101E32EA486FE00E60E86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AB9102662EA526A700E60E86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.4.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AB9101CD2EA486FC00E60E86 /* RealityKitContent */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RealityKitContent;
+		};
+		AB9102672EA526A700E60E86 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB9102662EA526A700E60E86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		AB9102692EA526A700E60E86 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB9102662EA526A700E60E86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		AB91026B2EA526A700E60E86 /* FirebaseFirestoreCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB9102662EA526A700E60E86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFirestoreCombine-Community";
+		};
+		AB91026D2EA526A700E60E86 /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB9102662EA526A700E60E86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		AB91026F2EA526A700E60E86 /* FirebaseFunctionsCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB9102662EA526A700E60E86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFunctionsCombine-Community";
+		};
+		AB9102712EA526A700E60E86 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB9102662EA526A700E60E86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		AB9102732EA526A700E60E86 /* FirebaseStorageCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB9102662EA526A700E60E86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseStorageCombine-Community";
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AB9101C02EA486FC00E60E86 /* Project object */;
+}
